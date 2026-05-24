@@ -112,7 +112,7 @@ cursor = conn.cursor(dictionary=True)
 # feed_group		: Feed group (PRI1, PRI2, .. DoH, SCANNERS etc)
 # feed_type		: IPv4 or DNSBL
 # feed_id		: Unique feed ID record (1..190)
-# group_id		: Group ID [FOREIGN KEY FOT pfb_groups]
+# group_id		: Group ID [FOREIGN KEY FOR pfb_groups]
 # source		: Feed source name (Easylist, CINS Army, Green Snow etc)
 # source_website	: Source URL (https://www.botvrij.eu/, https://cinsarmy.com/ etc)
 # header		: Feed name (GreenSnow, AZORult, EasyList_Russian etc)
